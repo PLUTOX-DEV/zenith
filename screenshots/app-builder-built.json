@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "ZENITH — Moderator, Manager, Ambassador",
+      "hasCanvas": false,
+      "bodyTextLen": 2948,
+      "bodyTextHash": "6137ec5325acaf07db3aa78d785be6332e77695f2bee46b194cefa4fb3e05331",
+      "bodyTextPrefix": "Skip to content Z E N I T H MODERATOR · MANAGER · AMBASSADOR SKI",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "ZENITH — Moderator, Manager, Ambassador",
+      "hasCanvas": false,
+      "bodyTextLen": 2948,
+      "bodyTextHash": "9cb45ac794bbbac9d903117ebb26c1fdfcc1095b9fc6c1f514d826986f0ebb3d",
+      "bodyTextPrefix": "Skip to content Z E N I T H MODERATOR · MANAGER · AMBASSADOR SKI",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
